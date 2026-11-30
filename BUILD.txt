@@ -1,0 +1,9 @@
+Game Thermal 80 · Сборка из исходного кода
+
+Требования: Windows x64 и .NET 8 SDK.
+В PowerShell из папки с GameThermal80.csproj выполните:
+
+dotnet publish GameThermal80.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=none -o publish
+
+Исполняемый файл появится в папке publish. Для чтения CPU Package требуется
+подписанный драйвер PawnIO с https://pawnio.eu/. Инструкция по запуску — README.txt.

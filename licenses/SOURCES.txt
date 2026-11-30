@@ -1,0 +1,31 @@
+Dependencies and corresponding source code
+
+LibreHardwareMonitorLib 0.9.6 (MPL-2.0)
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/v0.9.6
+
+BlackSharp.Core 1.0.7 (MPL-2.0)
+https://github.com/Blacktempel/BlackSharp
+https://www.nuget.org/packages/BlackSharp.Core/1.0.7
+
+DiskInfoToolkit 1.1.2 (MPL-2.0)
+https://github.com/Blacktempel/DiskInfoToolkit
+https://www.nuget.org/packages/DiskInfoToolkit/1.1.2
+
+RAMSPDToolkit-NDD 1.4.2 (MPL-2.0)
+https://github.com/Blacktempel/RAMSPDToolkit
+https://www.nuget.org/packages/RAMSPDToolkit-NDD/1.4.2
+
+HidSharp 2.6.4
+https://www.nuget.org/packages/HidSharp/2.6.4
+
+Mono.Posix.NETStandard 1.0.0
+https://www.nuget.org/packages/Mono.Posix.NETStandard/1.0.0
+https://go.microsoft.com/fwlink/?linkid=869050
+
+.NET Runtime and Windows Desktop Runtime 8.0.34; .NET libraries (MIT)
+https://github.com/dotnet/runtime
+https://github.com/dotnet/winforms
+https://github.com/dotnet/wpf
+https://github.com/dotnet/dotnet
+
+The separately installed PawnIO driver is available at https://pawnio.eu/.
